@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NuEmulation.View.Page_home"
+             Title="Page_home">
+    <ScrollView HorizontalScrollBarVisibility="Never">
+        <VerticalStackLayout Spacing="15">
+            <Grid RowDefinitions="*, Auto" BackgroundColor="#8A19D6" Padding="20" RowSpacing="15">
+                <FlexLayout Direction="Row" JustifyContent="SpaceBetween" HorizontalOptions="Fill" VerticalOptions="Fill">
+
+                    <Border Padding="15" BackgroundColor="#9939DB" HeightRequest="50" WidthRequest="50" StrokeThickness="0" >
+                        <Border.StrokeShape >
+                            <RoundRectangle CornerRadius="125"/>
+
+                        </Border.StrokeShape>
+                        <Image Source="user.png" Aspect="AspectFit"/>
+                    </Border>
+
+                    <HorizontalStackLayout Spacing="5">
+                        <Border Padding="15" BackgroundColor="#9939DB" HeightRequest="50" WidthRequest="50" StrokeThickness="0" >
+                            <Border.StrokeShape >
+                                <RoundRectangle CornerRadius="125"/>
+
+                            </Border.StrokeShape>
+                            <Image Source="disable_eye.png" Aspect="AspectFit"/>
+                        </Border>
+                        <Border Padding="15" BackgroundColor="#9939DB" HeightRequest="50" WidthRequest="50" StrokeThickness="0" >
+                            <Border.StrokeShape >
+                                <RoundRectangle CornerRadius="125"/>
+
+                            </Border.StrokeShape>
+                            <Image Source="about.png" Aspect="AspectFit"/>
+                        </Border>
+                        <Border Padding="15" BackgroundColor="#9939DB" HeightRequest="50" WidthRequest="50" StrokeThickness="0" >
+                            <Border.StrokeShape >
+                                <RoundRectangle CornerRadius="125"/>
+
+                            </Border.StrokeShape>
+                            <Image Source="chat_notice_bell_alarm.png" Aspect="AspectFit"/>
+                        </Border>
+
+                    </HorizontalStackLayout>
+                    
+                </FlexLayout>
+                <Grid Grid.Row="1" Margin="0,0,0,0">
+                    <Grid>
+                        <Label Text="Bienvenido usuario: Stoiken" TextColor="White" FontSize="16" HorizontalTextAlignment="Center"/>
+                    </Grid>
+                </Grid>
+            </Grid>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

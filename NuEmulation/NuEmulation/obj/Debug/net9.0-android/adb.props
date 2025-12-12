@@ -1,0 +1,2 @@
+AdbTarget=-s 172.16.40.105:39467
+AdbOptions=
